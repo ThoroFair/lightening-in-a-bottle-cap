@@ -1,0 +1,14 @@
+Comment,Designator,Footprint,LCSC Part #,Notes
+USB-C 16P Receptacle (HRO TYPE-C-31-M-12),J1,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,JLCPCB Extended (167k+ stock)
+TP4054 1S LiPo Charger IC (SOT-23-5),U1,SOT-23-5,C668215,JLCPCB Extended (UMW TP4054)
+5.1k 1% 0603 Resistor (USB-C CC1/CC2),"R1,R2",R_0603_1608Metric,C23186,JLCPCB Basic
+10k 1% 0603 Resistor (TP4054 Rprog = 100mA),R3,R_0603_1608Metric,C25804,JLCPCB Basic (swap to C23186 5.1k for 196mA)
+1k 1% 0603 Resistor (Charge LED),R4,R_0603_1608Metric,C21190,JLCPCB Basic
+100R 1% 0603 Resistor (LED Current Limit),"R5,R6,R7",R_0603_1608Metric,C22775,JLCPCB Basic (use 220R for Red/Amber LEDs)
+10uF 25V X5R 0805 MLCC Capacitor,"C1,C2",C_0805_2012Metric,C15850,JLCPCB Basic
+Red 0603 Charge Indicator LED,D_CHG,LED_0603_1608Metric,C2286,JLCPCB Basic
+Emerald Green 0805 High-Bright LED (Upward),"D1,D2",LED_0805_2012Metric,C2297,JLCPCB Basic (swap LCSC # for Blue/White/Red)
+Optional Bottom-Side Downward 0805 LED,D3_SMD,LED_0805_2012Metric,C2297,Optional (DNP if using 5mm THT D3_TH)
+8x8mm 6-Pin DPDT Self-Locking Push Switch,SW1,SW_Push_8x8mm_6Pin_DPDT,DNP_THT,Hand-solder THT (10 sec) or JLCPCB THT
+5mm Colored/Auto-RGB Downward LED (THT),D3_TH,LED_D5.0mm,DNP_THT,Hand-solder THT (optional if D3_SMD populated)
+2-Pin 2.0mm LiPo Battery Pads (B+ / B-),J2,Conn_Battery_2Pin_P2.0mm,DNP_THT,Solder 3.7V LiPo (501220/601220) or JST-PH
