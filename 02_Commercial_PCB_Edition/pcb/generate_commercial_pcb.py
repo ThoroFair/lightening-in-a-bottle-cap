@@ -1,10 +1,10 @@
 #!/usr/bin/python3
 """
-Commercial PCB Edition — KiCad 7 Circular PCB Generator + DRC + JLCPCB Export
-==============================================================================
+Lightening in a Bottle Cap — Commercial PCB Edition (KiCad 7 + DRC + JLCPCB)
+=============================================================================
 Uses native KiCad 7 (pcbnew + kicad-cli) and official KiCad 7 footprints to
 build a DRC-verified (0 errors, 0 unconnected nets) Ø31.2 mm circular 2-layer
-PCB for the Commercial Screw-Locked LED Bottle Cap:
+PCB for the Lightening in a Bottle Cap (Commercial Screw-Locked Edition):
 
   - USB-C 16-pin receptacle (HRO TYPE-C-31-M-12, LCSC C165948) w/ 4 THT shield legs
   - 2x 5.1k ohm CC1/CC2 pulldown resistors (works on ALL USB-C PD chargers)
@@ -322,7 +322,7 @@ def build_board():
 
     add_silk_text(board, "B+", +7.8, -3.2, 0.85)
     add_silk_text(board, "B-", +9.8, -3.2, 0.85)
-    add_silk_text(board, "GLOWCAP PRO", 0.0, +11.6, 0.85)
+    add_silk_text(board, "LIGHTENING", 0.0, +11.6, 0.85)
     add_silk_text(board, "5V 100mA", 0.0, +12.9, 0.80)
     add_silk_text(board, "DOWN LED", 0.0, +11.4, 0.85, layer=pcbnew.B_SilkS)
 

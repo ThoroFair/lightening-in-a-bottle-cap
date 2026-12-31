@@ -103,7 +103,7 @@ def render_commercial_blueprint():
 
     fig, axes = plt.subplots(1, 2, figsize=(16, 7.6), facecolor="#0d1117")
     fig.suptitle(
-        "Commercial PCB Edition — Screw-Locked LED Bottle Cap Engineering Cutaway (Poland Spring 26.7mm)",
+        "Lightening in a Bottle Cap — Commercial Screw-Locked Cutaway (Poland Spring 26.7mm)",
         fontsize=14, fontweight="bold", color="#f0f6fc", y=0.97
     )
 
@@ -297,7 +297,7 @@ def render_commercial_3d_exploded():
     ax.set_axis_off()
 
     # Clean right-hand legend panel (zero overlap with 3D meshes!)
-    fig.text(0.50, 0.94, "Commercial PCB Edition — 4-Part Exploded Assembly (Bambu A1 + JLCPCB SMT)",
+    fig.text(0.50, 0.94, "Lightening in a Bottle Cap — 4-Part Commercial Assembly (Bambu A1 + JLCPCB SMT)",
              ha="center", color="#f0f6fc", fontsize=14, fontweight="bold")
 
     callouts = [
@@ -351,7 +351,7 @@ def render_pcb_preview():
 
     fig, axes = plt.subplots(1, 2, figsize=(15, 7.6), facecolor="#0d1117")
     fig.suptitle(
-        "Commercial Circular PCB (Ø31.2mm, 2-Layer FR-4) — KiCad 7 DRC Verified (0 Errors, 0 Unconnected Nets)",
+        "Lightening in a Bottle Cap — Ø31.2mm 2-Layer PCB (KiCad 7 DRC: 0 Errors, 0 Unconnected)",
         fontsize=13.5, fontweight="bold", color="#f0f6fc", y=0.97
     )
 

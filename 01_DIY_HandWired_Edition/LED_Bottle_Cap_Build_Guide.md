@@ -1,4 +1,4 @@
-# Dual-Glow LED Water Bottle Cap — Bambu Lab A1 Build Guide
+# Lightening in a Bottle Cap — DIY Hand-Wired Edition (Bambu Lab A1 Build Guide)
 
 ![3D Exploded View — USB-C Rechargeable & Ultra-Slim CR2032](docs/led_bottle_cap_3d_preview.png)
 

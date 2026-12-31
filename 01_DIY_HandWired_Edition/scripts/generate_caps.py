@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Parametric 3D Printable LED Bottle Cap Generator (Bambu Lab A1 Optimized)
-=========================================================================
+Lightening in a Bottle Cap — Parametric 3D Printable Generator (Bambu Lab A1)
+=============================================================================
 Generates watertight, manifold STL and Bambu Studio 3MF files for two
 dual-glow (downward bottle-lantern + upward translucent-dome) LED bottle
 cap variants across three common water-bottle thread standards:
@@ -738,7 +738,7 @@ def export_bambu_3mf(parts: list, output_path: str):
 
     model = ET.Element(f"{{{ns}}}model", unit="millimeter", attrib={"xml:lang": "en-US"})
     meta = ET.SubElement(model, f"{{{ns}}}metadata", name="Application")
-    meta.text = "LED Bottle Cap Parametric CAD Generator"
+    meta.text = "Lightening in a Bottle Cap Parametric CAD Generator"
 
     resources = ET.SubElement(model, f"{{{ns}}}resources")
     build = ET.SubElement(model, f"{{{ns}}}build")

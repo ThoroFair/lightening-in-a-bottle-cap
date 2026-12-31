@@ -1,6 +1,6 @@
-# LED Water Bottle Cap — Commercial PCB & Screw-Locked Edition
+# Lightening in a Bottle Cap — Commercial PCB & Screw-Locked Edition
 
-This is **Section 2** of the LED Water Bottle Cap project: a production-ready upgrade engineered for small-batch manufacturing, fast (<60 second) assembly, and commercial durability.
+This is **Section 2** of the **Lightening in a Bottle Cap** (`ThoroFair/lightening-in-a-bottle-cap`) project: a production-ready upgrade engineered for small-batch manufacturing, fast (<60 second) assembly, and commercial durability.
 
 It pairs a **DRC-verified Ø31.2 mm circular 2-layer SMT PCB** (ready for direct 1-click upload to JLCPCB or PCBWay) with a **3-screw M2-locked 3D-printed enclosure** for the Bambu Lab A1 across all three standard water bottle neck threads.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Commercial PCB Edition — Screw-Locked LED Bottle Cap 3D CAD Generator
-======================================================================
+Lightening in a Bottle Cap — Commercial PCB Edition 3D CAD Generator
+=====================================================================
 Engineered specifically for the Ø31.2 mm single-board circular PCB
 (LED_BottleCap_Commercial.kicad_pcb) and commercial durability:
 
